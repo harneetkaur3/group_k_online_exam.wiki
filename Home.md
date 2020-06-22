@@ -4,12 +4,17 @@ The online examination system software is a tool which enables students to take 
 
 It can be adapted and used by universities, schools, and colleges to conduct online tests and compute onspot results
 
+**_In this wiki, you will find how to compile and run the code._**
+
 ## Authors
 Abinava Murali -abinavamurali.parupudi@carleton.ca
+
 Esraa Abujayyab -EsraaAbujayyab@cmail.carleton.ca
+
 Harneet Kaur -HarneetKaur3@cmail.carleton.ca
+
 Sanjana Dharan -SanjanaDharan@cmail.carleton.ca
 
 
 
-In this wiki, you will find how to compile and run the code.
+
