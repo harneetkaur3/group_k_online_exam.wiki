@@ -1,4 +1,4 @@
-### Running the Online Examination System
+### Running the Online Examination System*
 
 1) Compiling the project.
 
@@ -16,7 +16,12 @@
 
 4) Finally, to exit, enter 2, then press enter.
 
- 
+
+
+
+
+
+* A full user manual document (user manual.pdf) is provided in doc folder of the project.  
 
 
 
