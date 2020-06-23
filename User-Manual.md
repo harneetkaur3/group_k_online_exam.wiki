@@ -21,7 +21,7 @@
 
 
 
-* A full user manual document (user manual.pdf) is provided in doc folder of the project.  
+*A full user manual document (user manual.pdf) is provided in doc folder of the project.  
 
 
 
