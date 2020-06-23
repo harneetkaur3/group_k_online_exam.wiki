@@ -8,7 +8,7 @@
  
 
 
-2) Type **bin/./Examonline** and press enter.
+2) Type **bin/./Examonline** on Cygwin terminal and press enter.
 
  
 3) Enter 1, then press enter to go to the login screen.
@@ -21,7 +21,7 @@
 
 
 
-*A full user manual document (user manual.pdf) is provided in folder of the project.  
+*A full user manual document (user manual.pdf) is provided in the project folder.  
 
 
 
