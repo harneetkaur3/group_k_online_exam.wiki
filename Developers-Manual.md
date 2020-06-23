@@ -1,1 +1,1 @@
-*A full developer manual document (developer manual.pdf) is provided in doc folder of the project.
+*A full developer manual document (developer manual.pdf) is provided in the project folder.
